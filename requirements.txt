@@ -1,0 +1,22 @@
+# Core dependencies
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
+# Name matching (Task 1)
+rapidfuzz==3.6.1
+numpy==1.24.3
+
+# LLM and ML dependencies (Task 2)
+torch==2.1.2
+transformers==4.36.2
+sentencepiece==0.1.99
+accelerate==0.25.0
+
+# Database and storage
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# Utilities
+pydantic==2.5.3
+jinja2==3.1.3
